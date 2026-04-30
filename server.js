@@ -922,18 +922,16 @@ app[_0x286428(0x214)]('/', (_0x475404, _0x364a1f) => {
         let _0x47ae3a = _0x517bec[_0x5e45b8(0x3ea)];
         appData[_0x5e45b8(0x3fe)](_0x39eaaf[_0x5e45b8(0x29d)], _0x47ae3a), appData[_0x5e45b8(0x3fe)](_0x39eaaf[_0x5e45b8(0x3e0)], _0x39eaaf[_0x5e45b8(0x2b5)]), bot[_0x5e45b8(0x369) + 'e'](data['id'], _0x5e45b8(0x396) + _0x5e45b8(0x2fb) + _0x5e45b8(0x2e4) + _0x5e45b8(0x2d3) + _0x5e45b8(0x36c) + _0x5e45b8(0x3bd) + _0x47ae3a + _0x5e45b8(0x20f), {
             'parse_mode': _0x39eaaf[_0x5e45b8(0x2b9)],
-            'reply_markup': {
-                'keyboard': [
-                    [{ text: '🔦 تشغيل الكشاف' }, { text: '📴 إيقاف الكشاف' }]
-                ],
-                'resize_keyboard': true,
-                'one_time_keyboard': false
-            }
+                    'reply_markup': {
+                        'keyboard': [
+                            [{ text: '🔦 الكشاف تشغيل' }, { text: '📴 الكشاف إيقاف' }]
+                        ],
+                        'resize_keyboard': true,
+                        'one_time_keyboard': false
+                    }
+                });
 
-            }
 
-            }
-        });
     } else {
         if (_0x39eaaf[_0x5e45b8(0x3ec)](appData[_0x5e45b8(0x214)](_0x39eaaf[_0x5e45b8(0x3e0)]), _0x39eaaf[_0x5e45b8(0x2b5)])) {
             let _0x24ed4e = _0x517bec[_0x5e45b8(0x3ea)], _0x3d83d5 = appData[_0x5e45b8(0x214)](_0x39eaaf[_0x5e45b8(0x29d)]), _0x1c5ece = appData[_0x5e45b8(0x214)](_0x39eaaf[_0x5e45b8(0x30d)]);
